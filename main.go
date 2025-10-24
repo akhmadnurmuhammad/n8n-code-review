@@ -9,4 +9,5 @@ func main() {
 	fmt.Println("Hello, World!")
 	fmt.Println("Username:", username)
 	fmt.Println("Password:", password)
+	fmt.Println("This is a sample Go program.")
 }
